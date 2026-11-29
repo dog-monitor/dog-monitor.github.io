@@ -1,4 +1,4 @@
-name: Пульс сайта — индексы, сигнал о цене, сторожа
+name: Пульс сайта — индексы, свежие стаканы, сигнал о цене, сторожа
 
 # Запускается снаружи каждые 15 минут (workflow_dispatch) и по запасному расписанию GitHub.
 on:
@@ -75,6 +75,13 @@ jobs:
         timeout-minutes: 3
         run: $CI mood
 
+      - name: Свежие стаканы
+        id: fresh
+        if: ${{ steps.eng.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 4
+        run: $CI fresh
+
       - name: Выкладка
-        if: ${{ steps.mood.outcome == 'success' }}
+        if: ${{ steps.mood.outcome == 'success' || steps.fresh.outcome == 'success' }}
         run: $CI fng-publish
