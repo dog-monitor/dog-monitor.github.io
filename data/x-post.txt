@@ -1,15 +1,15 @@
-$DOG morning brief · Dec 2
-Price $0.0006561 · −2.2% 24h
-Fear & Greed: DOG 22 (extreme fear), crypto market 12
+$DOG morning brief · Dec 3
+Price $0.0006565 · −0.6% 24h
+Fear & Greed: DOG 24 (extreme fear), crypto market 13
 Biggest buy wall: 137M DOG at $0.00065 (~$89K)
-To exchanges 24h: 19M DOG (~$12K)
-Biggest sell wall: 11M DOG at $0.000787 (~$9K)
+To exchanges 24h: 18M DOG (~$12K)
+Biggest sell wall: 24M DOG at $0.00073 (~$18K)
 Full dashboard launching Dec 7
 
 ---
 
-Crypto market Fear & Greed: 12. $DOG is at 22 — extreme fear, but calmer than the market.
-Price $0.0006561, −2.2% in 24h.
+Crypto market Fear & Greed: 13. $DOG is at 24 — extreme fear, but calmer than the market.
+Price $0.0006565, −0.6% in 24h.
 Buyers wait with 137M DOG (~$89K) at $0.00065 — the biggest wall in the book.
-19M DOG (~$12K) moved to exchanges over 24h.
+18M DOG (~$12K) moved to exchanges over 24h.
 Full dashboard launching Dec 7
