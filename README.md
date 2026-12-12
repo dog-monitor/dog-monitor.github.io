@@ -28,9 +28,3 @@ index may not be copied, republished or reused without written permission (third
 
 Information only, not investment advice. Not affiliated with the DOG•GO•TO•THE•MOON team, the exchanges, DOG DATA or
 C2 Blockchain.
-
----
-
-Неофициальный монитор DOG•GO•TO•THE•MOON (руна Bitcoin 840000:3): цена и графики, один стакан 6 бирж, три индекса страха
-и жадности, топ-100 и все кошельки от 10 млн DOG. Код страницы, обработка данных и метод индекса DOG закрыты; здесь —
-только собранная страница и её данные. Все права защищены.

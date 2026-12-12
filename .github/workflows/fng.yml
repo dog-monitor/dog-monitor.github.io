@@ -1,6 +1,5 @@
-name: Пульс сайта — индексы, свежие стаканы, сигнал о цене, сторожа
+name: Pulse
 
-# Запускается снаружи каждые 15 минут (workflow_dispatch) и по запасному расписанию GitHub.
 on:
   schedule:
     - cron: '17 * * * *'
@@ -28,7 +27,7 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Движок
+      - name: Engine
         id: eng
         continue-on-error: true
         uses: actions/checkout@v5
@@ -39,11 +38,11 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Адрес сайта
+      - name: Site address
         if: ${{ steps.eng.outcome == 'success' }}
         run: $CI site-url
 
-      - name: Сторожа
+      - name: Watch
         if: ${{ steps.eng.outcome == 'success' }}
         continue-on-error: true
         env:
@@ -55,7 +54,7 @@ jobs:
           path: .alert
           key: alert-state-${{ github.run_id }}
           restore-keys: alert-state-
-      - name: Сигнал о цене
+      - name: Price signal
         if: ${{ steps.eng.outcome == 'success' }}
         continue-on-error: true
         env:
@@ -68,20 +67,20 @@ jobs:
           path: .alert
           key: alert-state-${{ github.run_id }}
 
-      - name: Индексы страха и жадности
+      - name: Fear and greed
         id: mood
         if: ${{ steps.eng.outcome == 'success' }}
         continue-on-error: true
         timeout-minutes: 3
         run: $CI mood
 
-      - name: Свежие стаканы
+      - name: Order books
         id: fresh
         if: ${{ steps.eng.outcome == 'success' }}
         continue-on-error: true
         timeout-minutes: 4
         run: $CI fresh
 
-      - name: Выкладка
+      - name: Publish
         if: ${{ steps.mood.outcome == 'success' || steps.fresh.outcome == 'success' }}
         run: $CI fng-publish

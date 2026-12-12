@@ -1,7 +1,5 @@
-name: Проверка живого сайта
+name: Site check
 
-# Живой сайт в Chrome (телефон, iPad, компьютер) и Safari (iPhone, iPad) — те же пункты, что перед выкладкой.
-# Не прошло дважды — задача краснеет, и GitHub присылает письмо. В репозиторий ничего не пишет.
 on:
   schedule:
     - cron: '23 */2 * * *'
@@ -27,7 +25,7 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Движок
+      - name: Engine
         uses: actions/checkout@v5
         with:
           repository: dog-monitor/engine
@@ -36,8 +34,8 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Адрес сайта
+      - name: Site address
         run: $CI site-url
 
-      - name: Живой сайт в браузере
+      - name: Live site in browsers
         run: $CI selfcheck --live

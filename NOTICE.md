@@ -1,17 +1,17 @@
-# Сторонние компоненты и данные
+# Third-party components and data
 
-**TradingView Lightweight Charts™** — библиотека графика цены.
-Copyright © TradingView, Inc. Лицензия Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
-Копия пакета `lightweight-charts@5.0.8` (файл `dist/lightweight-charts.standalone.production.js`) лежит в `vendor/lightweight-charts-5.0.8-dm1.js` вместе с текстом лицензии и NOTICE; jsDelivr (без изменений) — запасной путь. **Изменение (17.11.2026):** в обработчике касаний одно число — движение пальцем считается горизонтальным, если оно не круче ~50° (было ~27°): быстрый наклонный жест по графику листает график, а не страницу. Больше ничего не менялось; об изменении сказано и в начале самого файла. На графиках показан значок TradingView — он ведёт на график DOG/USD на https://www.tradingview.com; в подвале и справке сайта — ссылка на библиотеку и на TradingView.
+**TradingView Lightweight Charts™** — the price chart library.
+Copyright © TradingView, Inc. Licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+A copy of `lightweight-charts@5.0.8` (`dist/lightweight-charts.standalone.production.js`) is in `vendor/lightweight-charts-5.0.8-dm1.js`, together with its licence and NOTICE files; jsDelivr (unmodified) is the fallback. **Change (17 Nov 2026):** one number in the touch handler — a finger movement counts as horizontal if it is no steeper than ~50° (was ~27°), so a quick diagonal swipe scrolls the chart rather than the page. Nothing else was changed; the change is also noted at the top of the file. The charts show the TradingView logo, which links to the DOG/USD chart on https://www.tradingview.com; the site’s footer and guide link to the library and to TradingView.
 
-**Шрифт Inter** (и Inter Display) — Copyright 2016–2023 The Inter Project Authors (https://github.com/rsms/inter). Лицензия SIL Open Font License 1.1 (текст — `fonts/OFL-Inter.txt`). На сайте лежат его сокращённые до латиницы и кириллицы версии в формате WOFF (обычный, средний и полужирный, Inter Display полужирный и курсив только для знака «dog monitor»).
-**Шрифты Jost и Golos Text** — Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type) и 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text), SIL Open Font License 1.1 (`fonts/OFL-Jost.txt`, `fonts/OFL-GolosText.txt`) — ими был набран прежний вид сайта (убран 17.11.2026, файлы шрифтов остались в `fonts/`).
+**Inter** and **Inter Display** — Copyright 2016–2023 The Inter Project Authors (https://github.com/rsms/inter). SIL Open Font License 1.1 (`fonts/OFL-Inter.txt`). The site serves WOFF versions subset to Latin and Cyrillic: regular, medium, semibold and bold; Inter Display semibold and bold; an italic used only for the “dog monitor” mark.
+**Jost** and **Golos Text** — Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type) and 2019 The Golos Text Project Authors (https://github.com/googlefonts/golos-text). SIL Open Font License 1.1 (`fonts/OFL-Jost.txt`, `fonts/OFL-GolosText.txt`). Used by an earlier design of the site; the font files remain in `fonts/`.
 
-**Данные**
-- Публичные API бирж и блокчейн Bitcoin.
+**Data**
+- Public exchange APIs and the Bitcoin blockchain.
 - DOG DATA (https://www.dogdata.xyz).
-- CoinGecko — данные предоставлены CoinGecko (https://www.coingecko.com).
-- Индексы страха и жадности всего крипторынка: alternative.me (Crypto Fear & Greed Index, https://alternative.me/crypto/fear-and-greed-index/) и CoinMarketCap (CMC Crypto Fear and Greed Index, https://coinmarketcap.com/charts/fear-and-greed-index/) — показаны как есть, со ссылкой на источник.
-- C2 Blockchain — пресс-релизы о запасах DOG (ссылки на каждый релиз — в карточке компании).
+- CoinGecko — data provided by CoinGecko (https://www.coingecko.com).
+- Crypto market Fear & Greed indices: alternative.me (Crypto Fear & Greed Index, https://alternative.me/crypto/fear-and-greed-index/) and CoinMarketCap (CMC Crypto Fear and Greed Index, https://coinmarketcap.com/charts/fear-and-greed-index/) — shown as published, with a link to each source.
+- C2 Blockchain — press releases on its DOG holdings (each release is linked in the company card).
 
-Сайт неофициальный и не связан с командой DOG•GO•TO•THE•MOON, перечисленными биржами, DOG DATA и C2 Blockchain. Информация носит справочный характер и не является инвестиционной рекомендацией.
+The site is unofficial and not affiliated with the DOG•GO•TO•THE•MOON team, the exchanges listed, DOG DATA or C2 Blockchain. It is for information only and is not investment advice.

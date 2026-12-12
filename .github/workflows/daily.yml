@@ -1,4 +1,4 @@
-name: Обновление DOG Монитора
+name: Update
 
 on:
   schedule:
@@ -9,16 +9,16 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'full — полная сводка; wallets — средние цены кошельков; page — только страница; news — запись о запасах компаний; promo — картинка для X'
+        description: 'full — full report; wallets; page — the page only; news — company holdings; promo — images'
         default: full
         type: choice
         options: [full, wallets, page, news, promo]
       news:
-        description: 'для news — JSON-массив записей'
+        description: 'for news — a JSON array of records'
         default: ''
         type: string
       debug:
-        description: 'полный вывод в лог (лог публичный — после разбора удалить запуск)'
+        description: 'full output in the log (the log is public — delete the run afterwards)'
         default: false
         type: boolean
 
@@ -45,7 +45,7 @@ jobs:
           ref: main
           fetch-depth: 1
 
-      - name: Движок
+      - name: Engine
         uses: actions/checkout@v5
         with:
           repository: dog-monitor/engine
@@ -54,64 +54,64 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Адрес сайта
+      - name: Site address
         run: $CI site-url
 
-      - name: Данные
+      - name: Data
         if: env.MODE == 'full'
         run: $CI data
 
-      - name: Средние цены кошельков
+      - name: Wallets
         if: env.MODE == 'full' || env.MODE == 'wallets'
         continue-on-error: true
         timeout-minutes: 12
         run: $CI cost
 
-      - name: Мем-монеты
+      - name: Meme coins
         if: env.MODE == 'full' || env.MODE == 'wallets'
         continue-on-error: true
         timeout-minutes: 4
         run: $CI memes
 
-      - name: Индексы страха и жадности
+      - name: Fear and greed
         if: env.MODE == 'full' || env.MODE == 'wallets'
         continue-on-error: true
         timeout-minutes: 3
         run: $CI mood
 
-      - name: Крупные кошельки
+      - name: Large wallets
         if: env.MODE == 'full'
         continue-on-error: true
         timeout-minutes: 8
         run: $CI whales
 
-      - name: Запасы компаний
+      - name: Company holdings
         if: env.MODE == 'news'
         env:
           NEWS: ${{ github.event.inputs.news }}
         run: $CI news
 
-      - name: Страница
+      - name: Page
         id: page
         if: env.MODE != 'news' && env.MODE != 'promo'
         continue-on-error: true
         timeout-minutes: 4
         run: $CI page
 
-      - name: Автопроверка в браузере
+      - name: Browser check
         id: selfcheck
         if: env.MODE != 'news' && env.MODE != 'promo'
         continue-on-error: true
         timeout-minutes: 12
         run: $CI selfcheck
 
-      - name: Картинка для X
+      - name: Images
         if: env.MODE == 'full' || env.MODE == 'promo'
         continue-on-error: true
         timeout-minutes: 8
         run: $CI promo
 
-      - name: Утреннее сообщение
+      - name: Message
         if: env.MODE == 'full' || env.MODE == 'news'
         continue-on-error: true
         env:
@@ -119,18 +119,18 @@ jobs:
           UMAMI_KEY: ${{ secrets.UMAMI_KEY }}
         run: $CI message
 
-      - name: Выкладка
+      - name: Publish
         env:
           SELFCHECK: ${{ steps.selfcheck.outcome }}
         run: $CI publish
 
-      - name: Проверка выкладки
+      - name: Live check
         if: env.MODE == 'full'
         timeout-minutes: 12
         run: $CI livecheck
 
-      - name: Итог автопроверки
+      - name: Check result
         if: ${{ always() && steps.selfcheck.outcome == 'failure' }}
         run: |
-          echo "::error::Автопроверка нашла проблемы — см. шаг «Автопроверка в браузере»"
+          echo "::error::The browser check found problems — see the step Browser check"
           exit 1
