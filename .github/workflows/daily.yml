@@ -38,7 +38,7 @@ env:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v5
         with:
@@ -59,6 +59,7 @@ jobs:
 
       - name: Data
         if: env.MODE == 'full'
+        timeout-minutes: 25
         run: $CI data
 
       - name: Wallets
