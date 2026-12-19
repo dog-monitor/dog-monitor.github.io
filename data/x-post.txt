@@ -2,16 +2,16 @@ GM $DOG holders · Sat Dec 19
 
 Fear & Greed: market 12, $DOG 22. Panic everywhere — DOG a bit steadier.
 
-• Price $0.0006133 · +0.0% 24h · −12% 30d
-• Onto exchanges 24h: 30M DOG (~$18K)
-• 10M+ wallets 24h: +8M DOG
+• Price $0.0006163 · −2.1% 24h · −11% 30d
+• Onto exchanges 24h: 30M DOG (~$19K)
+• 10M+ wallets 24h: +6M DOG
 
 Live → dog-monitor.github.io
 
 ---
 
-Good morning. $DOG at $0.0006133 (+0.0% in 24h).
+Good morning. $DOG at $0.0006163 (−2.1% in 24h).
 Fear & Greed is 12 for crypto and 22 for $DOG.
-30M DOG moved onto exchanges, 10M+ wallets added 8M.
+30M DOG moved onto exchanges, 10M+ wallets added 6M.
 
 Live → dog-monitor.github.io
