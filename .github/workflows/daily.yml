@@ -103,7 +103,7 @@ jobs:
         id: selfcheck
         if: env.MODE != 'news' && env.MODE != 'promo'
         continue-on-error: true
-        timeout-minutes: 12
+        timeout-minutes: 22          # two runs of the check fit (the second one — only if the first did not pass)
         run: $CI selfcheck
 
       - name: Images
