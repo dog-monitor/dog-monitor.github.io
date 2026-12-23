@@ -1,7 +1,7 @@
 {
   "name": "DOG Monitor",
   "short_name": "DOG Monitor",
-  "description": "Live tracker for DOG•GO•TO•THE•MOON: price and charts, five exchanges in one order book, Fear & Greed indices for DOG and for all meme coins, DOG vs the top meme coins, the top 100 and every 10M+ wallet. Opens instantly, refreshes itself while open, works offline.",
+  "description": "Live tracker for DOG•GO•TO•THE•MOON: price and charts, five exchanges in one order book, three Fear & Greed indices, DOG vs the top meme coins, the top 100 and every 10M+ wallet. Opens instantly, refreshes itself while open, works offline.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
