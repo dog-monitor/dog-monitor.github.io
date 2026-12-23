@@ -18,7 +18,7 @@ env:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 22
+    timeout-minutes: 40          # the browsers sometimes take 10 minutes to install; two runs of the check must still fit
     steps:
       - uses: actions/checkout@v5
         with:
