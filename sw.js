@@ -1,7 +1,8 @@
 // DOG Monitor service worker: instant start and an offline copy of the site.
 // Page: served from the saved copy at once; the fresh version downloads next (if it differs, the page is told and reloads itself).
 // Chart library, fonts and icons never change — from the cache. data/*.json: network first, the last saved copy on failure.
-// Other pages of the site (e.g. /classic/, now only a redirect) — network only. Requests to exchanges and DOG DATA are not touched.
+// Pages with their own address (/memes/, /2026/): the fresh one, but on a slow or missing connection the saved copy after 0.9 s.
+// Other pages (e.g. /classic/, now only a redirect) — network only. Requests to exchanges and DOG DATA are not touched.
 const CACHE = 'dogmon-v7';
 const SHELL = new URL('./', self.location).href;
 const CORE = ['manifest.webmanifest', 'favicon.svg', 'icons/moon.svg', 'icons/c2-lion-light.png', 'icons/c2-lion-dark.png', 'fonts/inter-400.woff', 'fonts/inter-500.woff', 'fonts/inter-600.woff', 'fonts/inter-700.woff', 'fonts/inter-display-600.woff', 'fonts/inter-display-700.woff', 'fonts/inter-mark.woff', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'vendor/lightweight-charts-5.0.8-dm1.js'];
@@ -40,6 +41,14 @@ async function shell(e) {
   return net.catch(() => Response.error());
 }
 
+async function page(e, req, key) {
+  const cache = await caches.open(CACHE), saved = await cache.match(key);
+  const net = fetch(req).then(r => { if (r.ok && r.type === 'basic') e.waitUntil(cache.put(key, r.clone())); return r.ok || !saved ? r : saved; });
+  if (!saved) return net;
+  e.waitUntil(net.catch(() => { }));
+  return Promise.race([net.catch(() => saved), new Promise(x => setTimeout(() => x(saved), 900))]);
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -52,6 +61,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(shell(e));
     return;
   }
+  if (req.mode === 'navigate' && /\/(memes|2026)\/$/.test(u.pathname)) { e.respondWith(page(e, req, key)); return; }
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).catch(() => caches.match(key).then(m => m || caches.match(SHELL)).then(m => m || Response.error())));
     return;
