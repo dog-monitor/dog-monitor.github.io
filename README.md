@@ -5,7 +5,6 @@
 - Live price and charts: candles from 15 minutes to 1 week, RSI and MACD, DOG against bitcoin.
 - Five exchanges in one order book.
 - Three Fear & Greed indices: alternative.me, CoinMarketCap and DOG Monitor’s own DOG index.
-- **[DOG in 2026](https://dog-monitor.github.io/2026/)** — the year in one picture, with your own place among holders on it.
 - DOG against the top meme coins.
 - The top 100 and every 10M+ DOG wallet, average cost, coins in profit and loss, C2 Blockchain holdings.
 

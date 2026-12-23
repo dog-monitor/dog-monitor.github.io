@@ -1,7 +1,7 @@
 // DOG Monitor service worker: instant start and an offline copy of the site.
 // Page: served from the saved copy at once; the fresh version downloads next (if it differs, the page is told and reloads itself).
 // Chart library, fonts and icons never change — from the cache. data/*.json: network first, the last saved copy on failure.
-// Other pages of the site (/2026/; /classic/, now only a redirect) — network only. Requests to exchanges and DOG DATA are not touched.
+// Other pages of the site (/classic/, now only a redirect) — network only. Requests to exchanges and DOG DATA are not touched.
 const CACHE = 'dogmon-v8';
 const SHELL = new URL('./', self.location).href;
 const CORE = ['manifest.webmanifest', 'favicon.svg', 'icons/moon.svg', 'icons/c2-lion-light.png', 'icons/c2-lion-dark.png', 'fonts/inter-400.woff', 'fonts/inter-500.woff', 'fonts/inter-600.woff', 'fonts/inter-700.woff', 'fonts/inter-display-600.woff', 'fonts/inter-display-700.woff', 'fonts/inter-mark.woff', 'icons/icon-192.png', 'icons/apple-touch-icon.png', 'vendor/lightweight-charts-5.0.8-dm1.js'];
