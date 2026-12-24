@@ -1,17 +1,18 @@
 Good morning, $DOG · Thu Dec 24
 
-The market is at 13 on Fear & Greed. $DOG: 21, extreme fear.
+The market is at 13 on Fear & Greed. $DOG: 24, extreme fear.
 
-• Price $0.0005916 · −4.4% 24h · −16% 30d
-• Biggest buy wall: 31M at $0.0005767 (~$18K)
-• Biggest sell wall: 19M at $0.00071 (~$13K)
+• Price $0.0006022 · −2.2% 24h · −14% 30d
+• Onto exchanges 24h: 20M DOG (~$12K)
+• 10M+ wallets 24h: +8M DOG
+• Biggest buy wall: 32M at $0.0005767 (~$18K)
 
 Live → dog-monitor.github.io
 
 ---
 
-GM. $DOG at $0.0005916 (−4.4% in 24h).
-Fear & Greed is 13 for crypto and 21 for $DOG.
-Buyers wait with 31M DOG at $0.0005767, the biggest sell wall is 19M at $0.00071.
+GM. $DOG at $0.0006022 (−2.2% in 24h).
+Fear & Greed is 13 for crypto and 24 for $DOG.
+20M DOG moved onto exchanges, 10M+ wallets added 8M.
 
 Live → dog-monitor.github.io
