@@ -1,17 +1,17 @@
 GM $DOG holders · Fri Dec 25
 
-Wallets with 10M+ DOG added 37M DOG (~$23K) in a day.
+Wallets with 10M+ DOG added 34M DOG (~$21K) in a day.
 
-• Price $0.0006164 · +3.2% 24h · −12% 30d
-• Fear & Greed: DOG 25 (extreme fear) · market 15
-• Off exchanges 24h: 5M DOG (~$3K)
+• Price $0.0006201 · +3.0% 24h · −11% 30d
+• Fear & Greed: DOG 26 (fear) · market 15
+• Off exchanges 24h: 8M DOG (~$5K)
 
 Live → dog-monitor.github.io
 
 ---
 
-Good morning. $DOG at $0.0006164 (+3.2% in 24h).
-10M+ wallets added 37M.
-Fear & Greed is 15 for crypto and 25 for $DOG, 5M DOG left exchanges.
+Good morning. $DOG at $0.0006201 (+3.0% in 24h).
+10M+ wallets added 34M.
+Fear & Greed is 15 for crypto and 26 for $DOG, 8M DOG left exchanges.
 
 Live → dog-monitor.github.io
