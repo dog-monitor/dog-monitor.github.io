@@ -1,18 +1,17 @@
 Morning, $DOG fam · Sat Dec 26
 
-116M DOG (~$72K) left exchanges overnight.
+166M DOG (~$101K) left exchanges overnight.
 
-• Price $0.0006159 · +2.0% 24h · −10% 30d
+• Price $0.0006113 · +1.5% 24h · −11% 30d
 • Fear & Greed: DOG 26 (fear) · market 15
-• 10M+ wallets 24h: +6M DOG
-• Biggest buy wall: 17M at $0.0005215 (~$9K)
+• Biggest buy wall: 34M at $0.0005753 (~$20K)
 
 Live → dog-monitor.github.io
 
 ---
 
-Morning. $DOG at $0.0006159 (+2.0% in 24h).
-116M DOG left exchanges.
-Fear & Greed is 15 for crypto and 26 for $DOG, 10M+ wallets added 6M.
+Morning. $DOG at $0.0006113 (+1.5% in 24h).
+166M DOG left exchanges.
+Fear & Greed is 15 for crypto and 26 for $DOG, buyers wait with 34M DOG at $0.0005753.
 
 Live → dog-monitor.github.io
